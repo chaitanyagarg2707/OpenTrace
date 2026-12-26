@@ -8,7 +8,7 @@ Explore how a smartphone, electric vehicle, lithium-ion battery, solar panel, se
 
 ## Run it
 
-**Quick start.** Extract the ZIP and open [dist/index.html](dist/index.html) in a recent desktop browser. No build, login, API key or network connection is needed. The separately supplied OpenTrace-1.1.0.html contains the same bytes. If a file preview disables JavaScript or storage, download it and open it in a regular browser window.
+**Quick start.** Extract the ZIP and open [dist/index.html](dist/index.html) in a recent desktop browser. No build, login, API key or network connection is needed. If a file preview disables JavaScript or storage, download it and open it in a regular browser window.
 
 **Recommended for ongoing research.** Use Node.js 24 with its standard SQLite module. In a terminal inside the extracted OpenTrace directory, run
 
