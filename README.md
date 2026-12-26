@@ -6,6 +6,20 @@ Explore how a smartphone, electric vehicle, lithium-ion battery, solar panel, se
 
 ![Dashboard](screenshots/OpenTrace-overview.jpg)
 
+### Explore the interface
+
+**Product exploration and supply-chain mapping**
+
+| Product Explorer | Global Supply Chain Map |
+|---|---|
+| ![Product Explorer](screenshots/Product-explorer.jpg) | ![Supply Chain Map](screenshots/Supply-chain-map.jpg) |
+
+**Risk and environmental intelligence**
+
+| Risk Intelligence | Environmental Impact |
+|---|---|
+| ![Risk Intelligence](screenshots/Risk-intelligence.jpg) | ![Environmental Impact](screenshots/Environmental-impact.jpg) |
+
 ## Run it
 
 **Quick start.** Extract the ZIP and open [dist/index.html](dist/index.html) in a recent desktop browser. No build, login, API key or network connection is needed. If a file preview disables JavaScript or storage, download it and open it in a regular browser window.
