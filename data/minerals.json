@@ -1,0 +1,1021 @@
+{
+  "sources": [
+    {
+      "id": "usgs-lithium",
+      "title": "Mineral Commodity Summaries 2025 · Lithium",
+      "publisher": "U.S. Geological Survey",
+      "date": "2025-03",
+      "period": "2023–2024",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf#page=115",
+      "metric": "Mine output, contained lithium",
+      "unit": "t Li",
+      "scope": "World excluding the United States",
+      "method": "USGS Mineral Commodity Summaries 2025, version 1.2, printed p. 111. Transcribed country and rounded world production for the two years. Reported metric tonnes retained.",
+      "limitations": "2024 is estimated. World totals are rounded. US production is withheld and excluded from the total. Values measure lithium content. Lithium carbonate equivalent would use a different basis. Estimates for 2023 include BR, CA, CN, NA, PT, ZW.",
+      "kind": "Official estimate",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "id": "usgs-cobalt",
+      "title": "Mineral Commodity Summaries 2025 · Cobalt",
+      "publisher": "U.S. Geological Survey",
+      "date": "2025-03",
+      "period": "2023–2024",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf#page=67",
+      "metric": "Mine output, contained cobalt",
+      "unit": "t Co",
+      "scope": "Worldwide",
+      "method": "USGS Mineral Commodity Summaries 2025, version 1.2, printed p. 63. Transcribed country and rounded world production for the two years. Reported metric tonnes retained.",
+      "limitations": "2024 is estimated. World totals are rounded. Mine output does not establish where cobalt was refined. New Caledonia is a separate reporting territory.",
+      "kind": "Official estimate",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "id": "usgs-nickel",
+      "title": "Mineral Commodity Summaries 2025 · Nickel",
+      "publisher": "U.S. Geological Survey",
+      "date": "2025-03",
+      "period": "2023–2024",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf#page=129",
+      "metric": "Mine output, contained nickel",
+      "unit": "t Ni",
+      "scope": "Worldwide",
+      "method": "USGS Mineral Commodity Summaries 2025, version 1.2, printed p. 125. Transcribed country and rounded world production for the two years. Reported metric tonnes retained.",
+      "limitations": "2024 is estimated. World totals are rounded. The series covers all nickel grades. It cannot isolate battery-grade output. New Caledonia is reported separately. Estimates for 2023 include CN, PH.",
+      "kind": "Official estimate",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "id": "usgs-copper",
+      "title": "Mineral Commodity Summaries 2025 · Copper",
+      "publisher": "U.S. Geological Survey",
+      "date": "2025-03",
+      "period": "2023–2024",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf#page=69",
+      "metric": "Mine output and refinery production in separate columns, contained copper",
+      "unit": "t Cu",
+      "scope": "Worldwide",
+      "method": "USGS Mineral Commodity Summaries 2025, version 1.2, printed p. 65. Transcribed country and rounded world production for the two years. Multiplied thousand tonnes by 1,000.",
+      "limitations": "2024 is estimated. World totals are rounded. Mining and refining are separate series. The 2023 mine figures for Kazakhstan and Russia and the refinery figure for Russia are estimated.",
+      "kind": "Official estimate",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "id": "usgs-graphite",
+      "title": "Mineral Commodity Summaries 2025 · Graphite (Natural)",
+      "publisher": "U.S. Geological Survey",
+      "date": "2025-03",
+      "period": "2023–2024",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf#page=89",
+      "metric": "Natural graphite mine output",
+      "unit": "t graphite",
+      "scope": "Worldwide",
+      "method": "USGS Mineral Commodity Summaries 2025, version 1.2, printed p. 85. Transcribed country and rounded world production for the two years. Reported metric tonnes retained.",
+      "limitations": "2024 is estimated. World totals are rounded. Includes natural graphite across grades. Synthetic graphite and downstream anode processing are outside this series. Estimates for 2023 include KP, MG, MZ, RU, TZ. Country entries exceed both rounded totals.",
+      "kind": "Official estimate",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "id": "usgs-rare",
+      "title": "Mineral Commodity Summaries 2025 · Rare Earths",
+      "publisher": "U.S. Geological Survey",
+      "date": "2025-03",
+      "period": "2023–2024",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf#page=149",
+      "metric": "Mined rare earths in oxide equivalent",
+      "unit": "t REO",
+      "scope": "Worldwide",
+      "method": "USGS Mineral Commodity Summaries 2025, version 1.2, printed p. 145. Transcribed country and rounded world production for the two years. Reported metric tonnes retained.",
+      "limitations": "2024 is estimated. World totals are rounded. China reports a production quota excluding undocumented output. Estimates for AU, MM, MG, MY, NG, TH and VN use Chinese import records for both years. This aggregate cannot isolate magnet-grade materials. Country entries exceed the rounded 2024 total.",
+      "kind": "Official estimate",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "id": "usgs-tin",
+      "title": "Mineral Commodity Summaries 2025 · Tin",
+      "publisher": "U.S. Geological Survey",
+      "date": "2025-03",
+      "period": "2023–2024",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf#page=189",
+      "metric": "Mine output, contained tin",
+      "unit": "t Sn",
+      "scope": "Worldwide",
+      "method": "USGS Mineral Commodity Summaries 2025, version 1.2, printed p. 185. Transcribed country and rounded world production for the two years. Reported metric tonnes retained.",
+      "limitations": "2024 is estimated. World totals are rounded. These figures represent contained tin. Solder production and the share available for electronics are unknown. Estimates for 2023 include MM, CN, CD, ID, LA, NG, RU, RW, VN.",
+      "kind": "Official estimate",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "id": "usgs-tantalum",
+      "title": "Mineral Commodity Summaries 2025 · Tantalum",
+      "publisher": "U.S. Geological Survey",
+      "date": "2025-03",
+      "period": "2023–2024",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf#page=181",
+      "metric": "Mine output, contained tantalum",
+      "unit": "t Ta",
+      "scope": "Worldwide",
+      "method": "USGS Mineral Commodity Summaries 2025, version 1.2, printed p. 177. Transcribed country and rounded world production for the two years. Reported metric tonnes retained.",
+      "limitations": "2024 is estimated. World totals are rounded. Mine production alone cannot verify an individual capacitor’s origin. Estimates for 2023 include BI, CN, CD, ET, NG, RU, RW.",
+      "kind": "Official estimate",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "id": "usgs-aluminium",
+      "title": "Mineral Commodity Summaries 2025 · Aluminum",
+      "publisher": "U.S. Geological Survey",
+      "date": "2025-03",
+      "period": "2023–2024",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf#page=37",
+      "metric": "Primary aluminium smelter output",
+      "unit": "t Al",
+      "scope": "Worldwide",
+      "method": "USGS Mineral Commodity Summaries 2025, version 1.2, printed p. 33. Transcribed country and rounded world production for the two years. Multiplied thousand tonnes by 1,000.",
+      "limitations": "2024 is estimated. World totals are rounded. Primary metal production only. Bauxite mining, alumina refining and recycled aluminium use different boundaries. Estimates for 2023 include CA, IS, IN, MY, NO, RU.",
+      "kind": "Official estimate",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "id": "usgs-silicon",
+      "title": "Mineral Commodity Summaries 2025 · Silicon",
+      "publisher": "U.S. Geological Survey",
+      "date": "2025-03",
+      "period": "2023–2024",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf#page=165",
+      "metric": "Metallurgical silicon metal production by silicon content",
+      "unit": "t Si",
+      "scope": "World excluding the United States",
+      "method": "USGS Mineral Commodity Summaries 2025, version 1.2, printed p. 161. Transcribed country and rounded world production for the two years. Multiplied thousand tonnes by 1,000.",
+      "limitations": "2024 is estimated. World totals are rounded. US production is withheld and excluded. The silicon metal column excludes ferrosilicon. This upstream measure cannot identify solar or semiconductor grade output.",
+      "kind": "Official estimate",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "series": [
+    {
+      "id": "lithium",
+      "material": "lithium",
+      "stage": "Extraction",
+      "source": "usgs-lithium",
+      "unit": "t Li",
+      "years": [
+        2023,
+        2024
+      ],
+      "estimated": [
+        false,
+        true
+      ],
+      "totals": [
+        204000,
+        240000
+      ],
+      "rows": {
+        "AR": [
+          8630,
+          18000
+        ],
+        "AU": [
+          91700,
+          88000
+        ],
+        "BR": [
+          5260,
+          10000
+        ],
+        "CA": [
+          3240,
+          4300
+        ],
+        "CL": [
+          41400,
+          49000
+        ],
+        "CN": [
+          35700,
+          41000
+        ],
+        "NA": [
+          2700,
+          2700
+        ],
+        "PT": [
+          380,
+          380
+        ],
+        "ZW": [
+          14900,
+          22000
+        ]
+      },
+      "note": "US production is withheld and excluded from the total. Values measure lithium content. Lithium carbonate equivalent would use a different basis. Estimates for 2023 include BR, CA, CN, NA, PT, ZW.",
+      "estimated2023": [
+        "BR",
+        "CA",
+        "CN",
+        "NA",
+        "PT",
+        "ZW"
+      ]
+    },
+    {
+      "id": "cobalt",
+      "material": "cobalt",
+      "stage": "Extraction",
+      "source": "usgs-cobalt",
+      "unit": "t Co",
+      "years": [
+        2023,
+        2024
+      ],
+      "estimated": [
+        false,
+        true
+      ],
+      "totals": [
+        238000,
+        290000
+      ],
+      "rows": {
+        "US": [
+          500,
+          300
+        ],
+        "AU": [
+          5220,
+          3600
+        ],
+        "CA": [
+          4220,
+          4500
+        ],
+        "CD": [
+          175000,
+          220000
+        ],
+        "CU": [
+          3300,
+          3500
+        ],
+        "ID": [
+          19000,
+          28000
+        ],
+        "MG": [
+          4000,
+          2600
+        ],
+        "NC": [
+          2570,
+          1500
+        ],
+        "PG": [
+          3070,
+          2800
+        ],
+        "PH": [
+          3800,
+          3800
+        ],
+        "RU": [
+          8700,
+          8700
+        ],
+        "TR": [
+          2500,
+          2700
+        ]
+      },
+      "note": "Mine output does not establish where cobalt was refined. New Caledonia is a separate reporting territory."
+    },
+    {
+      "id": "nickel",
+      "material": "nickel",
+      "stage": "Extraction",
+      "source": "usgs-nickel",
+      "unit": "t Ni",
+      "years": [
+        2023,
+        2024
+      ],
+      "estimated": [
+        false,
+        true
+      ],
+      "totals": [
+        3750000,
+        3700000
+      ],
+      "rows": {
+        "US": [
+          16400,
+          8000
+        ],
+        "AU": [
+          149000,
+          110000
+        ],
+        "BR": [
+          82700,
+          77000
+        ],
+        "CA": [
+          159000,
+          190000
+        ],
+        "CN": [
+          117000,
+          120000
+        ],
+        "ID": [
+          2030000,
+          2200000
+        ],
+        "NC": [
+          231000,
+          110000
+        ],
+        "PH": [
+          413000,
+          330000
+        ],
+        "RU": [
+          210000,
+          210000
+        ]
+      },
+      "note": "The series covers all nickel grades. It cannot isolate battery-grade output. New Caledonia is reported separately. Estimates for 2023 include CN, PH.",
+      "estimated2023": [
+        "CN",
+        "PH"
+      ]
+    },
+    {
+      "id": "copper",
+      "material": "copper",
+      "stage": "Extraction",
+      "source": "usgs-copper",
+      "unit": "t Cu",
+      "years": [
+        2023,
+        2024
+      ],
+      "estimated": [
+        false,
+        true
+      ],
+      "totals": [
+        22600000,
+        23000000
+      ],
+      "rows": {
+        "US": [
+          1130000,
+          1100000
+        ],
+        "AU": [
+          778000,
+          800000
+        ],
+        "CA": [
+          500000,
+          450000
+        ],
+        "CL": [
+          5250000,
+          5300000
+        ],
+        "CN": [
+          1820000,
+          1800000
+        ],
+        "CD": [
+          2930000,
+          3300000
+        ],
+        "IN": [
+          27000,
+          30000
+        ],
+        "ID": [
+          907000,
+          1100000
+        ],
+        "KZ": [
+          740000,
+          740000
+        ],
+        "MX": [
+          699000,
+          700000
+        ],
+        "PE": [
+          2760000,
+          2600000
+        ],
+        "PL": [
+          395000,
+          410000
+        ],
+        "RU": [
+          890000,
+          930000
+        ],
+        "ZM": [
+          712000,
+          680000
+        ]
+      },
+      "note": "Mining and refining are separate series. The 2023 mine figures for Kazakhstan and Russia and the refinery figure for Russia are estimated.",
+      "estimated2023": [
+        "KZ",
+        "RU"
+      ]
+    },
+    {
+      "id": "copper-refined",
+      "material": "copper",
+      "stage": "Processing",
+      "source": "usgs-copper",
+      "unit": "t Cu",
+      "years": [
+        2023,
+        2024
+      ],
+      "estimated": [
+        false,
+        true
+      ],
+      "totals": [
+        27000000,
+        27000000
+      ],
+      "rows": {
+        "US": [
+          882000,
+          890000
+        ],
+        "AU": [
+          442000,
+          460000
+        ],
+        "CA": [
+          315000,
+          320000
+        ],
+        "CL": [
+          2080000,
+          1900000
+        ],
+        "CN": [
+          12000000,
+          12000000
+        ],
+        "CD": [
+          2170000,
+          2500000
+        ],
+        "DE": [
+          609000,
+          630000
+        ],
+        "IN": [
+          509000,
+          510000
+        ],
+        "ID": [
+          225000,
+          350000
+        ],
+        "JP": [
+          1490000,
+          1600000
+        ],
+        "KZ": [
+          458000,
+          470000
+        ],
+        "KR": [
+          604000,
+          620000
+        ],
+        "MX": [
+          509000,
+          350000
+        ],
+        "PE": [
+          403000,
+          390000
+        ],
+        "PL": [
+          592000,
+          590000
+        ],
+        "RU": [
+          1000000,
+          960000
+        ],
+        "ZM": [
+          222000,
+          170000
+        ]
+      },
+      "note": "Refinery figures do not identify concentrate origins or trade flows. Estimates for 2023 include RU.",
+      "estimated2023": [
+        "RU"
+      ]
+    },
+    {
+      "id": "graphite",
+      "material": "graphite",
+      "stage": "Extraction",
+      "source": "usgs-graphite",
+      "unit": "t graphite",
+      "years": [
+        2023,
+        2024
+      ],
+      "estimated": [
+        false,
+        true
+      ],
+      "totals": [
+        1530000,
+        1600000
+      ],
+      "rows": {
+        "AT": [
+          500,
+          500
+        ],
+        "BR": [
+          66300,
+          68000
+        ],
+        "CA": [
+          5470,
+          20000
+        ],
+        "CN": [
+          1210000,
+          1270000
+        ],
+        "DE": [
+          180,
+          170
+        ],
+        "IN": [
+          25600,
+          27800
+        ],
+        "KP": [
+          8100,
+          8100
+        ],
+        "KR": [
+          9620,
+          9600
+        ],
+        "MG": [
+          63000,
+          89000
+        ],
+        "MX": [
+          1300,
+          900
+        ],
+        "MZ": [
+          98000,
+          75000
+        ],
+        "NO": [
+          6480,
+          7000
+        ],
+        "RU": [
+          15000,
+          20000
+        ],
+        "LK": [
+          3000,
+          3300
+        ],
+        "TZ": [
+          13200,
+          25000
+        ],
+        "TR": [
+          2800,
+          3100
+        ],
+        "UA": [
+          1670,
+          1200
+        ],
+        "VN": [
+          2500,
+          2000
+        ]
+      },
+      "note": "Includes natural graphite across grades. Synthetic graphite and downstream anode processing are outside this series. Estimates for 2023 include KP, MG, MZ, RU, TZ. Country entries exceed both rounded totals.",
+      "estimated2023": [
+        "KP",
+        "MG",
+        "MZ",
+        "RU",
+        "TZ"
+      ]
+    },
+    {
+      "id": "rare",
+      "material": "rare",
+      "stage": "Extraction",
+      "source": "usgs-rare",
+      "unit": "t REO",
+      "years": [
+        2023,
+        2024
+      ],
+      "estimated": [
+        false,
+        true
+      ],
+      "totals": [
+        376000,
+        390000
+      ],
+      "rows": {
+        "US": [
+          41600,
+          45000
+        ],
+        "AU": [
+          16000,
+          13000
+        ],
+        "BR": [
+          140,
+          20
+        ],
+        "MM": [
+          43000,
+          31000
+        ],
+        "CN": [
+          255000,
+          270000
+        ],
+        "IN": [
+          2900,
+          2900
+        ],
+        "MG": [
+          2100,
+          2000
+        ],
+        "MY": [
+          310,
+          130
+        ],
+        "NG": [
+          7200,
+          13000
+        ],
+        "RU": [
+          2500,
+          2500
+        ],
+        "TH": [
+          3600,
+          13000
+        ],
+        "VN": [
+          300,
+          300
+        ]
+      },
+      "note": "China reports a production quota excluding undocumented output. Estimates for AU, MM, MG, MY, NG, TH and VN use Chinese import records for both years. This aggregate cannot isolate magnet-grade materials. Country entries exceed the rounded 2024 total.",
+      "estimated2023": [
+        "AU",
+        "MM",
+        "MG",
+        "MY",
+        "NG",
+        "TH",
+        "VN"
+      ]
+    },
+    {
+      "id": "tin",
+      "material": "tin",
+      "stage": "Extraction",
+      "source": "usgs-tin",
+      "unit": "t Sn",
+      "years": [
+        2023,
+        2024
+      ],
+      "estimated": [
+        false,
+        true
+      ],
+      "totals": [
+        305000,
+        300000
+      ],
+      "rows": {
+        "AU": [
+          9850,
+          9900
+        ],
+        "BO": [
+          18700,
+          21000
+        ],
+        "BR": [
+          29300,
+          29000
+        ],
+        "MM": [
+          34000,
+          34000
+        ],
+        "CN": [
+          70000,
+          69000
+        ],
+        "CD": [
+          20000,
+          25000
+        ],
+        "ID": [
+          69000,
+          50000
+        ],
+        "LA": [
+          1700,
+          1500
+        ],
+        "MY": [
+          3770,
+          3000
+        ],
+        "NG": [
+          7000,
+          7000
+        ],
+        "PE": [
+          26200,
+          31000
+        ],
+        "RU": [
+          2700,
+          3000
+        ],
+        "RW": [
+          3600,
+          3600
+        ],
+        "VN": [
+          7600,
+          6700
+        ]
+      },
+      "note": "These figures represent contained tin. Solder production and the share available for electronics are unknown. Estimates for 2023 include MM, CN, CD, ID, LA, NG, RU, RW, VN.",
+      "estimated2023": [
+        "MM",
+        "CN",
+        "CD",
+        "ID",
+        "LA",
+        "NG",
+        "RU",
+        "RW",
+        "VN"
+      ]
+    },
+    {
+      "id": "tantalum",
+      "material": "tantalum",
+      "stage": "Extraction",
+      "source": "usgs-tantalum",
+      "unit": "t Ta",
+      "years": [
+        2023,
+        2024
+      ],
+      "estimated": [
+        false,
+        true
+      ],
+      "totals": [
+        2040,
+        2100
+      ],
+      "rows": {
+        "AU": [
+          44,
+          52
+        ],
+        "BO": [
+          1,
+          2
+        ],
+        "BR": [
+          138,
+          210
+        ],
+        "BI": [
+          1,
+          2
+        ],
+        "CN": [
+          78,
+          76
+        ],
+        "CD": [
+          920,
+          880
+        ],
+        "ET": [
+          40,
+          40
+        ],
+        "MZ": [
+          51,
+          55
+        ],
+        "NG": [
+          390,
+          390
+        ],
+        "RU": [
+          23,
+          29
+        ],
+        "RW": [
+          350,
+          350
+        ]
+      },
+      "note": "Mine production alone cannot verify an individual capacitor’s origin. Estimates for 2023 include BI, CN, CD, ET, NG, RU, RW.",
+      "estimated2023": [
+        "BI",
+        "CN",
+        "CD",
+        "ET",
+        "NG",
+        "RU",
+        "RW"
+      ]
+    },
+    {
+      "id": "aluminium",
+      "material": "aluminium",
+      "stage": "Processing",
+      "source": "usgs-aluminium",
+      "unit": "t Al",
+      "years": [
+        2023,
+        2024
+      ],
+      "estimated": [
+        false,
+        true
+      ],
+      "totals": [
+        70000000,
+        72000000
+      ],
+      "rows": {
+        "US": [
+          750000,
+          670000
+        ],
+        "AU": [
+          1560000,
+          1500000
+        ],
+        "BH": [
+          1620000,
+          1600000
+        ],
+        "BR": [
+          1020000,
+          1100000
+        ],
+        "CA": [
+          3200000,
+          3300000
+        ],
+        "CN": [
+          41600000,
+          43000000
+        ],
+        "IS": [
+          770000,
+          780000
+        ],
+        "IN": [
+          4100000,
+          4200000
+        ],
+        "MY": [
+          940000,
+          870000
+        ],
+        "NO": [
+          1300000,
+          1300000
+        ],
+        "RU": [
+          3700000,
+          3800000
+        ],
+        "AE": [
+          2660000,
+          2700000
+        ]
+      },
+      "note": "Primary metal production only. Bauxite mining, alumina refining and recycled aluminium use different boundaries. Estimates for 2023 include CA, IS, IN, MY, NO, RU.",
+      "estimated2023": [
+        "CA",
+        "IS",
+        "IN",
+        "MY",
+        "NO",
+        "RU"
+      ]
+    },
+    {
+      "id": "silicon",
+      "material": "silicon",
+      "stage": "Processing",
+      "source": "usgs-silicon",
+      "unit": "t Si",
+      "years": [
+        2023,
+        2024
+      ],
+      "estimated": [
+        false,
+        true
+      ],
+      "totals": [
+        4280000,
+        4600000
+      ],
+      "rows": {
+        "AU": [
+          39000,
+          40000
+        ],
+        "BR": [
+          196000,
+          190000
+        ],
+        "CA": [
+          29000,
+          30000
+        ],
+        "CN": [
+          3630000,
+          3900000
+        ],
+        "FR": [
+          90000,
+          90000
+        ],
+        "DE": [
+          59000,
+          60000
+        ],
+        "IS": [
+          24000,
+          20000
+        ],
+        "KZ": [
+          7000,
+          7000
+        ],
+        "NO": [
+          123000,
+          120000
+        ],
+        "RU": [
+          54000,
+          50000
+        ],
+        "ZA": [
+          13000,
+          10000
+        ],
+        "ES": [
+          5000,
+          5000
+        ]
+      },
+      "note": "US production is withheld and excluded. The silicon metal column excludes ferrosilicon. This upstream measure cannot identify solar or semiconductor grade output."
+    }
+  ]
+}

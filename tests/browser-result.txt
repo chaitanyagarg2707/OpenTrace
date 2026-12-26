@@ -1,0 +1,73 @@
+
+> opentrace@1.1.0 test:browser
+> node tests/browser.mjs chromium firefox webkit
+
+chromium 158.0.8127.0
+PASS file picker, two saved views, metadata, reload, full re-export equality
+PASS file 10 invalid files, empty, repeat, conflict, unversioned and optional note
+PASS file 500 entries, ms for import/export/list/filter [ 250, 103, 77, 18 ]
+PASS SQLite picker, two saved views, metadata, reload, server restart, full re-export equality
+PASS interrupted PUT left SQLite unchanged
+PASS SQLite 10 invalid files, empty, repeat, conflict, unversioned and optional note
+PASS SQLite 500 entries, ms for import/export/list/filter [ 440, 88, 65, 19 ]
+PASS portable to SQLite and SQLite to portable via picker
+PASS  Map selection, filters, zoom, save, reload, literal notes and removal
+PASS  Discovery, six product paths, all shock types, comparisons, search, history, evidence and environmental filters
+PASS  1440px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  1440px light · all 11 sections plus EV profile, country profile and simulation result
+PASS  1024px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  1024px light · all 11 sections plus EV profile, country profile and simulation result
+PASS  820px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  820px light · all 11 sections plus EV profile, country profile and simulation result
+PASS  768px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  768px light · all 11 sections plus EV profile, country profile and simulation result
+PASS  390px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  390px light · all 11 sections plus EV profile, country profile and simulation result
+PASS  320px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  320px light · all 11 sections plus EV profile, country profile and simulation result
+COMPLETE · 571 assertions
+
+firefox 153.0
+PASS file picker, two saved views, metadata, reload, full re-export equality
+PASS file 10 invalid files, empty, repeat, conflict, unversioned and optional note
+PASS SQLite picker, two saved views, metadata, reload, server restart, full re-export equality
+PASS SQLite 10 invalid files, empty, repeat, conflict, unversioned and optional note
+PASS portable to SQLite and SQLite to portable via picker
+PASS  Map selection, filters, zoom, save, reload, literal notes and removal
+PASS  Discovery, six product paths, all shock types, comparisons, search, history, evidence and environmental filters
+PASS  1440px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  1440px light · all 11 sections plus EV profile, country profile and simulation result
+PASS  1024px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  1024px light · all 11 sections plus EV profile, country profile and simulation result
+PASS  820px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  820px light · all 11 sections plus EV profile, country profile and simulation result
+PASS  768px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  768px light · all 11 sections plus EV profile, country profile and simulation result
+PASS  390px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  390px light · all 11 sections plus EV profile, country profile and simulation result
+PASS  320px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  320px light · all 11 sections plus EV profile, country profile and simulation result
+COMPLETE · 571 assertions
+
+webkit 26.5
+PASS file picker, two saved views, metadata, reload, full re-export equality
+PASS file 10 invalid files, empty, repeat, conflict, unversioned and optional note
+PASS SQLite picker, two saved views, metadata, reload, server restart, full re-export equality
+PASS SQLite 10 invalid files, empty, repeat, conflict, unversioned and optional note
+PASS portable to SQLite and SQLite to portable via picker
+PASS  Map selection, filters, zoom, save, reload, literal notes and removal
+PASS  Discovery, six product paths, all shock types, comparisons, search, history, evidence and environmental filters
+PASS  1440px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  1440px light · all 11 sections plus EV profile, country profile and simulation result
+PASS  1024px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  1024px light · all 11 sections plus EV profile, country profile and simulation result
+PASS  820px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  820px light · all 11 sections plus EV profile, country profile and simulation result
+PASS  768px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  768px light · all 11 sections plus EV profile, country profile and simulation result
+PASS  390px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  390px light · all 11 sections plus EV profile, country profile and simulation result
+PASS  320px dark · all 11 sections plus EV profile, country profile and simulation result
+PASS  320px light · all 11 sections plus EV profile, country profile and simulation result
+COMPLETE · 571 assertions
+

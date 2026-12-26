@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><title>OpenTrace · Browser regression tests</title>
+  <style>
+    body {
+      font: 14px system-ui;
+      background: #101827;
+      color: white;
+      margin: 18px;
+    }
+    iframe {
+      border: 0;
+      height: 850px;
+      display: block;
+    }
+    pre {
+      white-space: pre-wrap;
+      line-height: 1.6;
+    }
+    button {
+      padding: 8px;
+      margin: 4px;
+    }
+  </style>
+  <h2>OpenTrace · Offline build regression</h2>
+  <button id="run">Run browser tests</button
+  ><button id="mobile">Mobile view</button
+  ><button id="tablet">Tablet view</button>
+  <pre id="log" role="status">
+Use an isolated test origin. These checks create and remove a test investigation and change theme and recent products.</pre>
+  <iframe title="Test application" width="1240" src="index.html"></iframe>
+  <script>
+    const frame = document.querySelector("iframe"),
+      log = document.querySelector("#log");
+    const doc = () => frame.contentDocument;
+    const one = (s) => doc().querySelector(s);
+    const many = (s) => Array.from(doc().querySelectorAll(s));
+    // Wait for React to commit and force the frame to lay out, including in an inactive test tab.
+    const turn = () =>
+      new Promise((resolve) => {
+        const channel = new MessageChannel();
+        channel.port1.onmessage = () => {
+          channel.port1.close();
+          channel.port2.close();
+          resolve();
+        };
+        channel.port2.postMessage("flush");
+      });
+    const paint = async () => {
+      await turn();
+      await turn();
+      void doc().body.offsetWidth;
+    };
+    async function until(done) {
+      const stop = performance.now() + 5000;
+      while (!done() && performance.now() < stop)
+        await new Promise((r) => setTimeout(r, 16));
+    }
+    const click = async (s) => {
+      const b = typeof s === "string" ? one(s) : s;
+      if (!b) throw Error("Control not found " + s);
+      b.click();
+      await paint();
+    };
+    const btn = (n) => many("button").find((b) => b.textContent.trim() === n);
+    const choose = async (n, value) => {
+      const el = one('select[aria-label="' + n + '"]');
+      el.value = value;
+      el.dispatchEvent(new Event("change", { bubbles: true }));
+      await paint();
+      if (el.isConnected && el.value !== value)
+        throw Error(n + " did not update");
+    };
+    const text = async (s, value) => {
+      const el = one(s);
+      const proto = Object.getPrototypeOf(el);
+      Object.getOwnPropertyDescriptor(proto, "value").set.call(el, value);
+      el.dispatchEvent(new Event("input", { bubbles: true }));
+      await paint();
+    };
+    const nav = async (n) => {
+      if (frame.clientWidth <= 1000) await click('[aria-label="Open menu"]');
+      await click('.navItem[aria-label="' + n + '"]');
+    };
+    const resize = async (w) => {
+      frame.width = w;
+      await paint();
+    };
+    const reload = async () => {
+      const p = new Promise((r) => (frame.onload = r));
+      frame.src = "index.html";
+      await p;
+      await paint();
+      await doc().fonts.ready;
+      await paint();
+    };
+    let count = 0;
+    function check(ok, n) {
+      if (!ok) throw Error(n);
+      count++;
+    }
+    const say = (t) => (log.textContent += t + "\n");
+    function layout(label) {
+      check(
+        !!one("main h1") && !doc().body.innerText.includes("Unable to display"),
+        label + " missing UI",
+      );
+      check(
+        doc().documentElement.scrollWidth <= frame.clientWidth + 1,
+        label +
+          " horizontal overflow " +
+          doc().documentElement.scrollWidth +
+          " at " +
+          frame.clientWidth,
+      );
+      check(
+        !many("img").some((i) => i.complete && !i.naturalWidth),
+        label + " flag not loaded",
+      );
+    }
+    document.querySelector("#mobile").onclick = () => resize(390);
+    document.querySelector("#tablet").onclick = () => resize(820);
+    document.querySelector("#run").onclick = async function () {
+      this.disabled = true;
+      log.textContent = "";
+      count = 0;
+      try {
+        await reload();
+        if (doc().documentElement.dataset.theme === "light")
+          await click('[aria-label="Toggle theme"]');
+        check(many(".marker").length === 65, "mapped countries");
+        await click('[aria-label="Zoom in"]');
+        check(
+          one(".mapSurface svg > g").getAttribute("transform").includes("1.45"),
+          "zoom",
+        );
+        await click('[aria-label="Centre map"]');
+        await click('[aria-label="Expand map"]');
+        await choose("Product", "ev");
+        await choose("Material", "cobalt");
+        await choose("Stage", "Extraction");
+        check(many(".marker").length > 1, "extraction filter");
+        one('[data-cc="CD"]').dispatchEvent(
+          new MouseEvent("click", { bubbles: true }),
+        );
+        await paint();
+        check(one("h1").textContent === "DR Congo", "country selection");
+        await nav("Supply chain map");
+        await choose("Material", "cobalt");
+        await click(btn("Trade"));
+        check(many("tbody tr").length === 3, "trade rows");
+        await click(btn("Save"));
+        const id = "Regression " + Date.now();
+        await text("dialog input", id);
+        await text("dialog textarea", "Cobalt reference <b>literal</b>");
+        await click(btn("Save investigation"));
+        await until(() => !one("dialog"));
+        check(!one("dialog"), "save persisted");
+        await reload();
+        await nav("Saved investigations");
+        const card = many("section").find((x) => x.innerText.includes(id));
+        check(
+          card?.querySelector(".notes").innerText.includes("<b>literal</b>") &&
+            !card.querySelector(".notes b"),
+          "escaped notes and reload",
+        );
+        await click(card.querySelector(".btn.primary"));
+        check(
+          many("tbody tr").length === 3 &&
+            one('[aria-label="Material"]').value === "cobalt",
+          "reopen map",
+        );
+        await nav("Saved investigations");
+        await click(
+          many("section")
+            .find((x) => x.innerText.includes(id))
+            .querySelector(".text:last-child"),
+        );
+        await click(btn("Confirm delete"));
+        await until(() => !one("dialog"));
+        check(!doc().body.innerText.includes(id), "remove fixture");
+        say(
+          "PASS  Map selection, filters, zoom, save, reload, literal notes and removal",
+        );
+        await nav("Product explorer");
+        check(many(".tile").length === 6, "products");
+        await text("input[type=search]", "zzzzabc");
+        check(!!one(".empty"), "search empty");
+        await text("input[type=search]", "coffee");
+        await click(".tile");
+        check(one("h1").innerText === "Coffee", "discovery");
+        for (const id of [
+          "phone",
+          "ev",
+          "battery",
+          "chip",
+          "solar",
+          "coffee",
+        ]) {
+          await choose("Product", id);
+          check(many(".pathStep").length >= 2, "path " + id);
+        }
+        await choose("Product", "ev");
+        await click(btn("Simulate"));
+        await click(btn("Run simulation"));
+        check(
+          one(".result").innerText.includes("37.9%") &&
+            one(".result").innerText.includes("9.4%"),
+          "cobalt output",
+        );
+        await choose("Disruption type", "Temporary shutdown");
+        check(!one(".result"), "stale result hidden");
+        await click(btn("Run simulation"));
+        check(one(".result").innerText.includes("75.9%"), "shutdown");
+        await choose("Disruption type", "Import restriction");
+        await click(btn("Run simulation"));
+        check(!!one(".result"), "trade restriction");
+        await nav("Product comparison");
+        await click(btn("+ Add product"));
+        check(many(".three .panel").length === 3, "three products");
+        await choose("Product 1", "coffee");
+        await click('[aria-label="Search OpenTrace"]');
+        await text("dialog input", "lithium");
+        check(many("dialog .record").length > 10, "search results");
+        await choose("Result type", "Resources");
+        await click("dialog .record");
+        check(
+          one("h1").innerText === "Resource intelligence",
+          "search navigation",
+        );
+        await choose("Reporting year", "2023");
+        check(doc().body.innerText.includes("204,000"), "previous year");
+        await click(btn("Processing"));
+        check(doc().body.innerText.includes("70%"), "refining");
+        await click(".source");
+        check(one("dialog a").href.startsWith("https://"), "evidence URL");
+        await click('[aria-label="Close"]');
+        await nav("Environmental impact");
+        await choose("Product", "coffee");
+        await choose("Input", "lithium");
+        check(!!one(".empty"), "missing impacts");
+        await click(btn("Reset"));
+        check(many(".impacts .panel").length >= 4, "impact cards");
+        await nav("Evidence centre");
+        await choose("Evidence input", "beans");
+        await choose("Evidence country", "BR");
+        check(many(".evidenceRow").length >= 1, "evidence filters");
+        say(
+          "PASS  Discovery, six product paths, all shock types, comparisons, search, history, evidence and environmental filters",
+        );
+        for (const w of [1440, 1024, 820, 768, 390, 320]) {
+          await resize(w);
+          for (const theme of ["dark", "light"]) {
+            if (doc().documentElement.dataset.theme !== theme)
+              await click('[aria-label="Toggle theme"]');
+            for (const label of many(".navItem").map((b) =>
+              b.getAttribute("aria-label"),
+            )) {
+              await nav(label);
+              layout(label);
+              if (label === "Product explorer") {
+                await click(many(".tile")[1]);
+                layout("EV");
+              }
+              if (label === "Supply chain map") {
+                await choose("Country", "CN");
+                layout("China map");
+                await click(".chips .country");
+                layout("Country profile");
+              }
+              if (label === "Disruption simulator") {
+                await click(btn("Run simulation"));
+                layout("Scenario results");
+              }
+            }
+            say(
+              "PASS  " +
+                w +
+                "px " +
+                theme +
+                " · all 11 sections plus EV profile, country profile and simulation result",
+            );
+          }
+        }
+        await resize(1280);
+        await click('[aria-label="Toggle theme"]');
+        await nav("Global dashboard");
+        say("COMPLETE · " + count + " assertions");
+      } catch (e) {
+        say("FAIL  " + e.message + " · " + e.stack);
+      } finally {
+        this.disabled = false;
+      }
+    };
+  </script>
+</html>

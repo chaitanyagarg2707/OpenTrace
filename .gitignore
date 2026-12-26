@@ -1,0 +1,7 @@
+node_modules/
+qa-output/
+*.sqlite
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
+.DS_Store

@@ -1,0 +1,747 @@
+{
+  "sources": [
+    {
+      "id": "usgs-mobile",
+      "title": "A world of minerals in your mobile device",
+      "publisher": "U.S. Geological Survey",
+      "date": "2016-09-15",
+      "period": "2016",
+      "url": "https://pubs.usgs.gov/gip/0167/gip167.pdf",
+      "metric": "Selected mineral uses in electronics",
+      "scope": "Global technology examples",
+      "method": "USGS GIP 167, functional description of components.",
+      "limitations": "Examples vary by model and year. Recycled content and material grades differ.",
+      "kind": "Published research"
+    },
+    {
+      "id": "apple-in",
+      "title": "Apple celebrates more than 25 years in India",
+      "publisher": "Apple",
+      "date": "2023-04",
+      "period": "2017–2023",
+      "url": "https://www.apple.com/in/newsroom/2023/04/apple-celebrates-more-than-25-years-in-india/",
+      "metric": "iPhone assembly presence",
+      "scope": "India",
+      "method": "Manufacturer statement about local assembly.",
+      "limitations": "No shipment, supplier allocation or market share is inferred.",
+      "kind": "Company disclosure"
+    },
+    {
+      "id": "iea-min",
+      "title": "The Role of Critical Minerals in Clean Energy Transitions",
+      "publisher": "IEA",
+      "date": "2021",
+      "period": "2021",
+      "url": "https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions",
+      "metric": "Material roles, environmental pressures and design alternatives",
+      "scope": "Global",
+      "method": "Technology review, especially p. 90 on motors and cells, and the chapter on responsible development.",
+      "limitations": "Chemistry and design determine the actual bill of materials. Environmental pressures depend on the site.",
+      "kind": "Published research"
+    },
+    {
+      "id": "iea-ev",
+      "title": "Global EV Outlook 2025",
+      "publisher": "IEA",
+      "date": "2025-05-14",
+      "period": "2024–2025",
+      "url": "https://www.iea.org/reports/global-ev-outlook-2025",
+      "metric": "Electric car and battery production examples",
+      "scope": "Global",
+      "method": "Production and trade chapters, electric vehicle batteries and technology case studies.",
+      "limitations": "Examples include several types of electric car and battery. No supplier contracts are inferred.",
+      "kind": "Published research"
+    },
+    {
+      "id": "iea-pv",
+      "title": "Solar PV Global Supply Chains",
+      "publisher": "IEA",
+      "date": "2022-07-07",
+      "period": "2021–2022",
+      "url": "https://www.iea.org/reports/solar-pv-global-supply-chains/executive-summary",
+      "metric": "Solar value chain stages and electricity demand",
+      "scope": "Global",
+      "method": "Manufacturing chain analysis for crystalline silicon, including concentration and process energy.",
+      "limitations": "The technology and production landscape can change. Plant-specific carbon intensity is unknown.",
+      "kind": "Published research"
+    },
+    {
+      "id": "doe-pv",
+      "title": "Solar Photovoltaic Manufacturing Basics",
+      "publisher": "U.S. Department of Energy",
+      "date": "Undated",
+      "period": "Process description",
+      "url": "https://www.energy.gov/cmei/systems/solar-photovoltaic-manufacturing-basics",
+      "metric": "Materials and processes in a module",
+      "scope": "Crystalline silicon technology",
+      "method": "Process description from polysilicon to module assembly.",
+      "limitations": "Thin films and other cell architectures follow different paths.",
+      "kind": "Official guidance"
+    },
+    {
+      "id": "oecd-chip",
+      "title": "Mapping the semiconductor value chain",
+      "publisher": "OECD",
+      "date": "2025-06-24",
+      "period": "2022–2025",
+      "url": "https://www.oecd.org/en/publications/mapping-the-semiconductor-value-chain_4154cdbf-en.html",
+      "metric": "Foundries, wafer supply, design and packaging",
+      "scope": "Global",
+      "method": "Industry structure and examples in chapter 2 and figure 2.3. Five named foundries represent approximately 80% of foundry sales in the study.",
+      "limitations": "The combined share is specific to foundry sales. It cannot identify individual sourcing or leading-node capacity.",
+      "kind": "Published research"
+    },
+    {
+      "id": "fao-beans",
+      "title": "Arabica coffee manual for Lao PDR · Processing",
+      "publisher": "FAO",
+      "date": "2005-08",
+      "period": "2005",
+      "url": "https://www.fao.org/4/ae939e/ae939e08.htm",
+      "metric": "From cherry to exportable beans",
+      "scope": "Laos, Arabica example",
+      "method": "Agricultural manual describing processing, grading, storage and transport.",
+      "limitations": "A reference process. Regional practices and varieties differ.",
+      "kind": "Official guidance"
+    },
+    {
+      "id": "nca",
+      "title": "Lifecycle of Coffee",
+      "publisher": "National Coffee Association",
+      "date": "Undated",
+      "period": "Process description",
+      "url": "https://www.aboutcoffee.org/origins/lifecycle-of-coffee/",
+      "metric": "Cultivation, processing and roasting",
+      "scope": "Global overview",
+      "method": "Industry description of alternative production practices.",
+      "limitations": "No farm-specific volumes, origin trace or roast yield.",
+      "kind": "Industry guidance"
+    }
+  ],
+  "products": [
+    {
+      "id": "phone",
+      "name": "Smartphone",
+      "sector": "Electronics",
+      "overview": "Follow the minerals in a mobile device through its circuit board, speaker, battery and processor to handset assembly.",
+      "boundary": "A representative handset with a lithium-ion cell. The assembly example covers Apple in India. Models use different metals and battery chemistries. Recycled cobalt and aluminium can decouple a handset from primary output.",
+      "gap": "A mine cannot be assigned to a particular handset. Assembly volumes, retail routes and recycled shares vary.",
+      "concern": "A shortage of suitable capacitors or processors can hold up assembly even when other materials are available.",
+      "source": "usgs-mobile"
+    },
+    {
+      "id": "ev",
+      "name": "Electric vehicle",
+      "sector": "Transport",
+      "overview": "Trace a battery electric car with a nickel-based lithium-ion pack and a permanent-magnet drive motor.",
+      "boundary": "Selected inputs to a passenger car with an NMC-type battery. LFP batteries can avoid nickel and cobalt. Induction motors can avoid rare-earth magnets.",
+      "gap": "Actual pack chemistry, contracts, inventory, logistics and vehicle-specific material quantities are unknown.",
+      "concern": "A constrained cathode input can affect the pack. An alternative cell chemistry may require a vehicle redesign.",
+      "source": "iea-min"
+    },
+    {
+      "id": "battery",
+      "name": "Lithium-ion battery",
+      "sector": "Energy storage",
+      "overview": "Explore how metal compounds, conductive graphite and current collectors become cells and a battery pack.",
+      "boundary": "Illustrative nickel manganese cobalt oxide (NMC) pack with natural graphite. The model covers selected inputs only. Synthetic graphite and LFP are alternatives in some designs.",
+      "gap": "No factory sourcing, conversion yields, manganese production or grade-specific inventories are modelled.",
+      "concern": "Access to mined material alone cannot guarantee battery-grade chemicals or qualified cells.",
+      "source": "iea-min"
+    },
+    {
+      "id": "solar",
+      "name": "Solar panel",
+      "sector": "Renewable energy",
+      "overview": "Follow the crystalline silicon route from purification through wafer slicing, solar cell fabrication and module assembly.",
+      "boundary": "A framed, crystalline silicon module with copper interconnects. Thin-film panels have a different chain.",
+      "gap": "No brand-level sourcing, glass production, installation route or panel-specific recycled content.",
+      "concern": "Disruptions at purification and wafer production can affect multiple module makers.",
+      "source": "doe-pv"
+    },
+    {
+      "id": "chip",
+      "name": "Semiconductor",
+      "sector": "Electronics",
+      "overview": "Explore the silicon wafer, chip design, fabrication, packaging and testing needed to produce an integrated circuit.",
+      "boundary": "A general silicon device. Fabrication capacity spans different technologies. Bulk silicon statistics include uses outside electronics.",
+      "gap": "No process-node allocation, equipment qualification, customer contracts or fab-level utilisation.",
+      "concern": "Available capacity may be incompatible with a chip design, even at another established foundry.",
+      "source": "oecd-chip"
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee",
+      "sector": "Agriculture",
+      "overview": "Follow a coffee harvest from cherries through processing, grading, trade and roasting.",
+      "boundary": "An example washed coffee chain. Output is reported in green bean equivalents. Some beans are dry processed or roasted at origin.",
+      "gap": "No individual farms, certification status, container routes, roast losses or brand purchases are assigned.",
+      "concern": "Quality, variety and harvest season can limit substitution between producing countries.",
+      "source": "fao-beans"
+    }
+  ],
+  "materials": [
+    [
+      "lithium",
+      "Lithium",
+      "Cathode chemistry",
+      "Brine and rock extraction have different water and energy needs.",
+      "Changing from NMC to LFP retains lithium demand.",
+      "iea-min"
+    ],
+    [
+      "cobalt",
+      "Cobalt",
+      "Cathode stabilisation",
+      "Mining waste and metal recovery require site-specific assessment.",
+      "LFP can remove cobalt from the cathode.",
+      "iea-min"
+    ],
+    [
+      "nickel",
+      "Nickel",
+      "Nickel-rich cathodes",
+      "Ore grade and processing energy influence emissions.",
+      "LFP cathodes use no nickel.",
+      "iea-min"
+    ],
+    [
+      "copper",
+      "Copper",
+      "Electrical conductors and collectors",
+      "Mine waste, water use and recovery are relevant to primary supply.",
+      "Check conductor specifications before assuming interchangeability.",
+      "iea-min"
+    ],
+    [
+      "graphite",
+      "Natural graphite",
+      "Anode material",
+      "Mining waste and purification energy depend on process.",
+      "Synthetic graphite is another anode input. Its production is excluded here.",
+      "iea-min"
+    ],
+    [
+      "rare",
+      "Rare earths",
+      "Magnets in motors and speakers",
+      "Separation creates waste streams that require treatment.",
+      "Induction motors can avoid permanent magnets.",
+      "iea-min"
+    ],
+    [
+      "tin",
+      "Tin",
+      "Solder and display coatings",
+      "Review mining waste and end-of-life recovery.",
+      "No qualified solder substitute is assessed.",
+      "usgs-mobile"
+    ],
+    [
+      "tantalum",
+      "Tantalum",
+      "Capacitors",
+      "Assess mine waste and component recovery separately.",
+      "No capacitor redesign is assumed.",
+      "usgs-mobile"
+    ],
+    [
+      "aluminium",
+      "Aluminium",
+      "Battery enclosures and panel frames",
+      "Check electricity supply and recycled content when assessing smelting.",
+      "Recovered metal can reduce demand for primary metal where specifications permit.",
+      "iea-min"
+    ],
+    [
+      "silicon",
+      "Silicon",
+      "Feedstock for high-purity silicon",
+      "Smelting and purification energy vary by process.",
+      "Bulk silicon is not a substitute for wafer-grade material.",
+      "oecd-chip"
+    ],
+    [
+      "polysilicon",
+      "Polysilicon",
+      "Crystalline wafers",
+      "Purification and ingot production are energy intensive.",
+      "Thin-film PV uses a different production route.",
+      "doe-pv"
+    ],
+    [
+      "beans",
+      "Coffee beans",
+      "Green coffee for roasting",
+      "Wet processing needs water and management of waste streams.",
+      "Other origins may differ in variety and quality.",
+      "fao-beans"
+    ],
+    [
+      "cells",
+      "Battery cells",
+      "Storage modules",
+      "Assess energy, yield and cell lifetime together.",
+      "Qualification depends on chemistry and pack architecture.",
+      "iea-ev"
+    ],
+    [
+      "chips",
+      "Wafer fabrication",
+      "Integrated circuits",
+      "Water per wafer layer and electricity vary by technology.",
+      "Process technology and packaging must match the design.",
+      "oecd-chip"
+    ]
+  ],
+  "components": [
+    [
+      "board",
+      "Circuit board",
+      "Manufacturing"
+    ],
+    [
+      "speaker",
+      "Speaker magnets",
+      "Manufacturing"
+    ],
+    [
+      "mobilecell",
+      "Handset cell",
+      "Manufacturing"
+    ],
+    [
+      "cathode",
+      "Cathode material",
+      "Processing"
+    ],
+    [
+      "anode",
+      "Anode material",
+      "Processing"
+    ],
+    [
+      "motor",
+      "Electric motor",
+      "Manufacturing"
+    ],
+    [
+      "wafer",
+      "Silicon wafer",
+      "Processing"
+    ],
+    [
+      "pvcell",
+      "Solar cell",
+      "Manufacturing"
+    ],
+    [
+      "design",
+      "Chip design",
+      "Design"
+    ],
+    [
+      "test",
+      "Packaging and test",
+      "Manufacturing"
+    ],
+    [
+      "cherries",
+      "Coffee cherries",
+      "Cultivation"
+    ],
+    [
+      "milling",
+      "Drying and milling",
+      "Processing"
+    ],
+    [
+      "shipment",
+      "Green bean transport",
+      "Trade"
+    ],
+    [
+      "roast",
+      "Roasting",
+      "Manufacturing"
+    ]
+  ],
+  "edges": [
+    [
+      "copper",
+      "board",
+      "usgs-mobile",
+      "Conductive connections"
+    ],
+    [
+      "tantalum",
+      "board",
+      "usgs-mobile",
+      "Capacitors"
+    ],
+    [
+      "tin",
+      "board",
+      "usgs-mobile",
+      "Solder"
+    ],
+    [
+      "board",
+      "phone",
+      "usgs-mobile",
+      "Electronics integration"
+    ],
+    [
+      "rare",
+      "speaker",
+      "usgs-mobile",
+      "Permanent magnets"
+    ],
+    [
+      "speaker",
+      "phone",
+      "usgs-mobile",
+      "Audio hardware"
+    ],
+    [
+      "lithium",
+      "mobilecell",
+      "usgs-mobile",
+      "Cathode"
+    ],
+    [
+      "graphite",
+      "mobilecell",
+      "usgs-mobile",
+      "Anode"
+    ],
+    [
+      "mobilecell",
+      "phone",
+      "usgs-mobile",
+      "Power supply"
+    ],
+    [
+      "chip",
+      "phone",
+      "oecd-chip",
+      "Application processor"
+    ],
+    [
+      "nickel",
+      "cathode",
+      "iea-min",
+      "Selected NMC chemistry"
+    ],
+    [
+      "cobalt",
+      "cathode",
+      "iea-min",
+      "Selected NMC chemistry"
+    ],
+    [
+      "lithium",
+      "cathode",
+      "iea-min",
+      "Lithium compounds"
+    ],
+    [
+      "graphite",
+      "anode",
+      "iea-min",
+      "Graphitic carbon"
+    ],
+    [
+      "anode",
+      "cells",
+      "iea-min",
+      "Negative electrode"
+    ],
+    [
+      "cathode",
+      "cells",
+      "iea-min",
+      "Positive electrode"
+    ],
+    [
+      "copper",
+      "cells",
+      "iea-min",
+      "Current collector"
+    ],
+    [
+      "cells",
+      "battery",
+      "iea-min",
+      "Cell integration"
+    ],
+    [
+      "aluminium",
+      "battery",
+      "iea-min",
+      "Pack housing"
+    ],
+    [
+      "battery",
+      "ev",
+      "iea-min",
+      "Traction pack"
+    ],
+    [
+      "rare",
+      "motor",
+      "iea-min",
+      "Permanent magnets"
+    ],
+    [
+      "copper",
+      "motor",
+      "iea-min",
+      "Motor windings"
+    ],
+    [
+      "motor",
+      "ev",
+      "iea-min",
+      "Propulsion"
+    ],
+    [
+      "silicon",
+      "polysilicon",
+      "oecd-chip",
+      "Purification"
+    ],
+    [
+      "polysilicon",
+      "wafer",
+      "oecd-chip",
+      "Ingot growth and slicing"
+    ],
+    [
+      "wafer",
+      "chips",
+      "oecd-chip",
+      "Circuit fabrication"
+    ],
+    [
+      "design",
+      "chips",
+      "oecd-chip",
+      "Process-specific layout"
+    ],
+    [
+      "chips",
+      "test",
+      "oecd-chip",
+      "Dicing and packaging"
+    ],
+    [
+      "test",
+      "chip",
+      "oecd-chip",
+      "Tested device"
+    ],
+    [
+      "wafer",
+      "pvcell",
+      "doe-pv",
+      "Solar-grade wafer processing"
+    ],
+    [
+      "pvcell",
+      "solar",
+      "doe-pv",
+      "Joined cell strings"
+    ],
+    [
+      "copper",
+      "solar",
+      "doe-pv",
+      "Interconnect ribbons"
+    ],
+    [
+      "aluminium",
+      "solar",
+      "doe-pv",
+      "Frame"
+    ],
+    [
+      "cherries",
+      "milling",
+      "fao-beans",
+      "Harvest and process"
+    ],
+    [
+      "milling",
+      "beans",
+      "fao-beans",
+      "Grade green beans"
+    ],
+    [
+      "beans",
+      "shipment",
+      "fao-beans",
+      "Storage and transport"
+    ],
+    [
+      "shipment",
+      "roast",
+      "nca",
+      "Receive green beans"
+    ],
+    [
+      "roast",
+      "coffee",
+      "nca",
+      "Roasted coffee"
+    ],
+    [
+      "cobalt",
+      "mobilecell",
+      "env-apple",
+      "Cobalt in a handset battery, including recycled supply"
+    ],
+    [
+      "aluminium",
+      "phone",
+      "env-apple",
+      "Enclosure metal, including recycled supply"
+    ]
+  ],
+  "roles": [
+    [
+      "IN",
+      "phone",
+      "Assembly",
+      "Apple iPhone assembly example",
+      "apple-in"
+    ],
+    [
+      "CN",
+      "ev",
+      "Assembly",
+      "Electric car production",
+      "iea-ev"
+    ],
+    [
+      "US",
+      "ev",
+      "Assembly",
+      "Electric car production",
+      "iea-ev"
+    ],
+    [
+      "MX",
+      "ev",
+      "Assembly",
+      "Electric car production",
+      "iea-ev"
+    ],
+    [
+      "JP",
+      "wafer",
+      "Processing",
+      "Silicon wafer supply",
+      "oecd-chip"
+    ],
+    [
+      "KR",
+      "wafer",
+      "Processing",
+      "Silicon wafer supply",
+      "oecd-chip"
+    ],
+    [
+      "TW",
+      "wafer",
+      "Processing",
+      "Silicon wafer supply",
+      "oecd-chip"
+    ],
+    [
+      "CN",
+      "solar",
+      "Assembly",
+      "Solar module assembly",
+      "iea-pv"
+    ],
+    [
+      "US",
+      "cells",
+      "Manufacturing",
+      "Battery cell production",
+      "iea-ev"
+    ],
+    [
+      "KR",
+      "cells",
+      "Manufacturing",
+      "Battery cell production",
+      "iea-ev"
+    ],
+    [
+      "JP",
+      "cells",
+      "Manufacturing",
+      "Battery cell production",
+      "iea-ev"
+    ],
+    [
+      "LA",
+      "milling",
+      "Processing",
+      "Arabica processing example",
+      "fao-beans"
+    ]
+  ],
+  "companies": [
+    [
+      "Apple",
+      "phone",
+      "Assembly in India",
+      "apple-in"
+    ],
+    [
+      "CATL",
+      "cells",
+      "Shenxing battery example",
+      "iea-ev"
+    ],
+    [
+      "BYD",
+      "ev",
+      "Electric vehicle platform example",
+      "iea-ev"
+    ],
+    [
+      "TSMC",
+      "chips",
+      "Chip foundry",
+      "oecd-chip"
+    ],
+    [
+      "UMC",
+      "chips",
+      "Chip foundry",
+      "oecd-chip"
+    ],
+    [
+      "SMIC",
+      "chips",
+      "Chip foundry",
+      "oecd-chip"
+    ],
+    [
+      "GlobalFoundries",
+      "chips",
+      "Chip foundry",
+      "oecd-chip"
+    ],
+    [
+      "Hua Hong",
+      "chips",
+      "Chip foundry",
+      "oecd-chip"
+    ]
+  ]
+}

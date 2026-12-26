@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "folders": [
+    "Research",
+    "Battery research"
+  ],
+  "entries": [
+    {
+      "id": "ot11-cobalt-reference",
+      "title": "Cobalt exposure · EV supply",
+      "folder": "Battery research",
+      "note": "DR Congo accounted for an estimated 220,000 of 290,000 tonnes of cobalt mine output in 2024. A 50% cut for 90 days exposes 37.93% of the series during the event and 9.35% on a 365-day basis with no buffer. The reference chain connects cobalt to the cathode. An EV output loss cannot be inferred. Source USGS, Mineral Commodity Summaries 2025, Cobalt.",
+      "date": "2026-12-19T11:20:00.000Z",
+      "view": {
+        "page": "simulator",
+        "p": "ev",
+        "sid": "lithium",
+        "cc": "CN",
+        "compare": [
+          "ev",
+          "battery"
+        ],
+        "scenario": {
+          "product": "ev",
+          "target": "cobalt",
+          "cc": "CD",
+          "type": "Output reduction",
+          "severity": 50,
+          "days": 90,
+          "buffer": 0
+        },
+        "ran": true,
+        "map": {
+          "material": "",
+          "stage": "",
+          "cc": "",
+          "band": "",
+          "coverage": "",
+          "layer": "Network",
+          "zoom": 1,
+          "dx": 0,
+          "dy": 0
+        },
+        "filters": {}
+      }
+    },
+    {
+      "id": "ot11-cobalt-buffer",
+      "title": "Cobalt exposure · 30-day buffer",
+      "folder": "Battery research",
+      "note": "The assumed buffer leaves 60 uncovered days. Annual-equivalent exposure falls to 6.24%, down 3.12 percentage points. This is a sensitivity test. It assumes a uniform rate and no substitute supply. Actual inventory and EV sourcing are unknown.",
+      "date": "2026-12-19T11:20:00.000Z",
+      "view": {
+        "page": "simulator",
+        "p": "ev",
+        "sid": "lithium",
+        "cc": "CN",
+        "compare": [
+          "ev",
+          "battery"
+        ],
+        "scenario": {
+          "product": "ev",
+          "target": "cobalt",
+          "cc": "CD",
+          "type": "Output reduction",
+          "severity": 50,
+          "days": 90,
+          "buffer": 30
+        },
+        "ran": true,
+        "map": {
+          "material": "",
+          "stage": "",
+          "cc": "",
+          "band": "",
+          "coverage": "",
+          "layer": "Network",
+          "zoom": 1,
+          "dx": 0,
+          "dy": 0
+        },
+        "filters": {}
+      }
+    }
+  ]
+}

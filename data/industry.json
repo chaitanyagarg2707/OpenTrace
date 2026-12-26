@@ -1,0 +1,969 @@
+{
+  "sources": [
+    {
+      "id": "ind-coffee",
+      "title": "Coffee: World Markets and Trade · Coffee Summary, p. 7",
+      "publisher": "USDA Foreign Agricultural Service",
+      "date": "2026-07",
+      "period": "2023/24 and 2024/25",
+      "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf#page=7",
+      "metric": "Total coffee production by marketing year",
+      "unit": "thousand 60 kg bags",
+      "scope": "Global, 25 named producers",
+      "method": "USDA Production, Supply and Distribution estimates. Production includes both Arabica and Robusta. The year label gives the start of the marketing year.",
+      "limitations": "Start months vary by country. Excludes the pooled other producers from individual country rows. Estimates can change with revisions.",
+      "kind": "Official estimate"
+    },
+    {
+      "id": "ind-cobalt",
+      "title": "Cobalt Market Report 2024 · Table 2, p. 43",
+      "publisher": "Cobalt Institute",
+      "date": "2025-05",
+      "period": "2023 and 2024",
+      "url": "https://www.cobaltinstitute.org/wp-content/uploads/2025/05/Cobalt-Market-Report-2024.pdf#page=44",
+      "metric": "Country shares of refined cobalt production",
+      "unit": "%",
+      "scope": "Global, 8 named producers",
+      "method": "Benchmark Mineral Intelligence estimates of refined cobalt output by location. Shares are rounded to one decimal.",
+      "limitations": "Shares span refined cobalt products. Published percentages may differ from 100% by rounding. The remainder includes producers grouped together.",
+      "kind": "Industry estimate"
+    },
+    {
+      "id": "ind-lithium",
+      "title": "Battery Circularity · Critical minerals, p. 23",
+      "publisher": "European Patent Office & International Energy Agency",
+      "date": "2026-04-29",
+      "period": "2024",
+      "url": "https://www.iea.org/reports/battery-circularity",
+      "metric": "Country shares of refined lithium output",
+      "unit": "%",
+      "scope": "Global, China and Chile",
+      "method": "EPO and IEA summary of IEA critical mineral data. Approximate shares stated in the text as about 70% and around one fifth are represented as 70% and 20%.",
+      "limitations": "Rounded shares for two countries only. Chemical processing occurs separately from mining. Other producers are unresolved.",
+      "kind": "Published research"
+    },
+    {
+      "id": "ind-minerals",
+      "title": "Global Critical Minerals Outlook 2025 · Refining, pp. 27, 30–31 and 175",
+      "publisher": "International Energy Agency",
+      "date": "2025-05-21",
+      "period": "2024",
+      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025",
+      "metric": "Country shares of refined nickel and magnet rare earths",
+      "unit": "%",
+      "scope": "Global, selected leading producers",
+      "method": "Rounded shares reported by the IEA for the location of production. Adapted from IEA (2025), Global Critical Minerals Outlook 2025, CC BY 4.0.",
+      "limitations": "Selected countries only. Production location and corporate ownership differ. Magnet rare earths are a subset of all rare earths.",
+      "kind": "Published research"
+    },
+    {
+      "id": "ind-poly",
+      "title": "Trends in Photovoltaic Applications 2025 · Figure 4.5, p. 55",
+      "publisher": "IEA PVPS",
+      "date": "2025",
+      "period": "2024",
+      "url": "https://iea-pvps.org/wp-content/uploads/2025/10/IEA-PVPS_Trends_2025-.pdf#page=57",
+      "metric": "Country shares of polysilicon production",
+      "unit": "%",
+      "scope": "Global, 4 named producers",
+      "method": "IEA PVPS and RTS Corporation estimate of production by location, including material for semiconductors under the chart footnote.",
+      "limitations": "The rounded percentages in the original sum to 100.1%. The app assigns the 0.7% residual to unnamed producers. No split by final application.",
+      "kind": "Published research"
+    },
+    {
+      "id": "ind-cells",
+      "title": "Global EV Outlook 2025 · Electric vehicle batteries",
+      "publisher": "International Energy Agency",
+      "date": "2025-05-14",
+      "period": "2024",
+      "url": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-batteries",
+      "metric": "Share of battery cell production",
+      "unit": "%",
+      "scope": "Global, China",
+      "method": "IEA estimate for battery cell output by manufacturing location in the EV battery supply chain discussion.",
+      "limitations": "The text provides one rounded national share. It also names the US, EU, Korea and Japan without giving individual shares in the passage. The measure excludes unused manufacturing capacity.",
+      "kind": "Published research"
+    },
+    {
+      "id": "ind-chips",
+      "title": "SIA comments on reciprocal trade · Semiconductor diversification, p. 4",
+      "publisher": "Semiconductor Industry Association",
+      "date": "2025-03-11",
+      "period": "2022",
+      "url": "https://www.semiconductors.org/wp-content/uploads/2025/03/SIA-Comments-Reciprocal-Trade-Practices-03-11-25.pdf#page=4",
+      "metric": "Share of wafer fabrication site capacity",
+      "unit": "%",
+      "scope": "Global, 5 named economies",
+      "method": "SIA chart using SEMI, Yole Group and BCG analysis. The wafer fabrication row assigns capacity by fab location across technology nodes.",
+      "limitations": "Capacity is distinct from production, sales or leading-edge capability. The EU and other regions remain pooled. Rounding affects the residual.",
+      "kind": "Industry estimate"
+    },
+    {
+      "id": "ind-wits-us-090111",
+      "title": "United States imports · Green coffee, excluding decaffeinated beans (HS 090111)",
+      "publisher": "World Bank WITS / UN Comtrade",
+      "date": "Release date unspecified",
+      "period": "2024",
+      "url": "https://wits.worldbank.org/trade/comtrade/en/country/USA/year/2024/tradeflow/Imports/partner/ALL/product/090111",
+      "metric": "Reported gross imports of green coffee, excluding decaffeinated beans",
+      "unit": "kg",
+      "scope": "United States as reporter, 3 named trade partners",
+      "method": "Importer-reported trade by partner under HS 1988/92 code 090111. The 3 leading individually named partners by trade value are shown. Quantities are in kilograms of the traded commodity.",
+      "limitations": "Trade across all end uses. Customs data do not identify specific buyers, manufacturing inputs or physical shipping routes. Partner reports can differ.",
+      "kind": "Official observed data"
+    },
+    {
+      "id": "ind-wits-de-090111",
+      "title": "Germany imports · Green coffee, excluding decaffeinated beans (HS 090111)",
+      "publisher": "World Bank WITS / UN Comtrade",
+      "date": "Release date unspecified",
+      "period": "2024",
+      "url": "https://wits.worldbank.org/trade/comtrade/en/country/DEU/year/2024/tradeflow/Imports/partner/ALL/product/090111",
+      "metric": "Reported gross imports of green coffee, excluding decaffeinated beans",
+      "unit": "kg",
+      "scope": "Germany as reporter, 3 named trade partners",
+      "method": "Importer-reported trade by partner under HS 1988/92 code 090111. The 3 leading individually named partners by trade value are shown. Quantities are in kilograms of the traded commodity.",
+      "limitations": "Trade across all end uses. Customs data do not identify specific buyers, manufacturing inputs or physical shipping routes. Partner reports can differ.",
+      "kind": "Official observed data"
+    },
+    {
+      "id": "ind-wits-cn-283691",
+      "title": "China imports · Lithium carbonates (HS 283691)",
+      "publisher": "World Bank WITS / UN Comtrade",
+      "date": "Release date unspecified",
+      "period": "2024",
+      "url": "https://wits.worldbank.org/trade/comtrade/en/country/CHN/year/2024/tradeflow/Imports/partner/ALL/product/283691",
+      "metric": "Reported gross imports of lithium carbonates",
+      "unit": "kg",
+      "scope": "China as reporter, 3 named trade partners",
+      "method": "Importer-reported trade by partner under HS 1988/92 code 283691. The 3 leading individually named partners by trade value are shown. Quantities are in kilograms of the traded commodity.",
+      "limitations": "Trade across all end uses. Customs data do not identify specific buyers, manufacturing inputs or physical shipping routes. Partner reports can differ.",
+      "kind": "Official observed data"
+    },
+    {
+      "id": "ind-wits-kr-282520",
+      "title": "South Korea imports · Lithium oxide and hydroxide (HS 282520)",
+      "publisher": "World Bank WITS / UN Comtrade",
+      "date": "Release date unspecified",
+      "period": "2024",
+      "url": "https://wits.worldbank.org/trade/comtrade/en/country/KOR/year/2024/tradeflow/Imports/partner/ALL/product/282520",
+      "metric": "Reported gross imports of lithium oxide and hydroxide",
+      "unit": "kg",
+      "scope": "South Korea as reporter, 4 named trade partners",
+      "method": "Importer-reported trade by partner under HS 1988/92 code 282520. The 4 leading individually named partners by trade value are shown. Quantities are in kilograms of the traded commodity.",
+      "limitations": "Trade across all end uses. Customs data do not identify specific buyers, manufacturing inputs or physical shipping routes. Partner reports can differ.",
+      "kind": "Official observed data"
+    },
+    {
+      "id": "ind-wits-cn-810510",
+      "title": "China imports · Unwrought cobalt, mattes and other intermediates (HS 810510)",
+      "publisher": "World Bank WITS / UN Comtrade",
+      "date": "Release date unspecified",
+      "period": "2024",
+      "url": "https://wits.worldbank.org/trade/comtrade/en/country/CHN/year/2024/tradeflow/Imports/partner/ALL/product/810510",
+      "metric": "Reported gross imports of unwrought cobalt, mattes and other intermediates",
+      "unit": "kg",
+      "scope": "China as reporter, 3 named trade partners",
+      "method": "Importer-reported trade by partner under HS 1988/92 code 810510. The 3 leading individually named partners by trade value are shown. Quantities are in kilograms of the traded commodity.",
+      "limitations": "Trade across all end uses. Customs data do not identify specific buyers, manufacturing inputs or physical shipping routes. Partner reports can differ.",
+      "kind": "Official observed data"
+    },
+    {
+      "id": "ind-wits-cn-260300",
+      "title": "China imports · Copper ores and concentrates (HS 260300)",
+      "publisher": "World Bank WITS / UN Comtrade",
+      "date": "Release date unspecified",
+      "period": "2024",
+      "url": "https://wits.worldbank.org/trade/comtrade/en/country/CHN/year/2024/tradeflow/Imports/partner/ALL/product/260300",
+      "metric": "Reported gross imports of copper ores and concentrates",
+      "unit": "kg",
+      "scope": "China as reporter, 3 named trade partners",
+      "method": "Importer-reported trade by partner under HS 1988/92 code 260300. The 3 leading individually named partners by trade value are shown. Quantities are in kilograms of the traded commodity.",
+      "limitations": "Trade across all end uses. Customs data do not identify specific buyers, manufacturing inputs or physical shipping routes. Partner reports can differ.",
+      "kind": "Official observed data"
+    },
+    {
+      "id": "ind-wits-jp-260400",
+      "title": "Japan imports · Nickel ores and concentrates (HS 260400)",
+      "publisher": "World Bank WITS / UN Comtrade",
+      "date": "Release date unspecified",
+      "period": "2024",
+      "url": "https://wits.worldbank.org/trade/comtrade/en/country/JPN/year/2024/tradeflow/Imports/partner/ALL/product/260400",
+      "metric": "Reported gross imports of nickel ores and concentrates",
+      "unit": "kg",
+      "scope": "Japan as reporter, 3 named trade partners",
+      "method": "Importer-reported trade by partner under HS 1988/92 code 260400. The 3 leading individually named partners by trade value are shown. Quantities are in kilograms of the traded commodity.",
+      "limitations": "Trade across all end uses. Customs data do not identify specific buyers, manufacturing inputs or physical shipping routes. Partner reports can differ.",
+      "kind": "Official observed data"
+    },
+    {
+      "id": "ind-wits-cn-280461",
+      "title": "China imports · Silicon of at least 99.99% purity by weight (HS 280461)",
+      "publisher": "World Bank WITS / UN Comtrade",
+      "date": "Release date unspecified",
+      "period": "2024",
+      "url": "https://wits.worldbank.org/trade/comtrade/en/country/CHN/year/2024/tradeflow/Imports/partner/ALL/product/280461",
+      "metric": "Reported gross imports of silicon of at least 99.99% purity by weight",
+      "unit": "kg",
+      "scope": "China as reporter, 3 named trade partners",
+      "method": "Importer-reported trade by partner under HS 1988/92 code 280461. The 3 leading individually named partners by trade value are shown. Quantities are in kilograms of the traded commodity.",
+      "limitations": "Trade across all end uses. Customs data do not identify specific buyers, manufacturing inputs or physical shipping routes. Partner reports can differ.",
+      "kind": "Official observed data"
+    },
+    {
+      "id": "ind-wits-us-854211",
+      "title": "United States imports · Digital monolithic integrated circuits (HS 854211)",
+      "publisher": "World Bank WITS / UN Comtrade",
+      "date": "Release date unspecified",
+      "period": "2024",
+      "url": "https://wits.worldbank.org/trade/comtrade/en/country/USA/year/2024/tradeflow/Imports/partner/ALL/product/854211",
+      "metric": "Reported gross imports of digital monolithic integrated circuits",
+      "unit": "USD",
+      "scope": "United States as reporter, 3 named trade partners",
+      "method": "Importer-reported trade by partner under HS 1988/92 code 854211. The 3 leading individually named partners by trade value are shown. USD thousands multiplied by 1,000. The pooled Other Asia category is omitted.",
+      "limitations": "Trade across all end uses. Customs data do not identify specific buyers, manufacturing inputs or physical shipping routes. Partner reports can differ.",
+      "kind": "Official observed data"
+    },
+    {
+      "id": "ind-wits-us-250410",
+      "title": "United States imports · Natural graphite powder and flakes (HS 250410)",
+      "publisher": "World Bank WITS / UN Comtrade",
+      "date": "Release date unspecified",
+      "period": "2024",
+      "url": "https://wits.worldbank.org/trade/comtrade/en/country/USA/year/2024/tradeflow/Imports/partner/ALL/product/250410",
+      "metric": "Reported gross imports of natural graphite powder and flakes",
+      "unit": "kg",
+      "scope": "United States as reporter, 3 named trade partners",
+      "method": "Importer-reported trade by partner under HS 1988/92 code 250410. The 3 leading individually named partners by trade value are shown. Quantities are in kilograms of the traded commodity.",
+      "limitations": "Trade across all end uses. Customs data do not identify specific buyers, manufacturing inputs or physical shipping routes. Partner reports can differ.",
+      "kind": "Official observed data"
+    },
+    {
+      "id": "ind-wits-in-800110",
+      "title": "India imports · Unalloyed unwrought tin (HS 800110)",
+      "publisher": "World Bank WITS / UN Comtrade",
+      "date": "Release date unspecified",
+      "period": "2024",
+      "url": "https://wits.worldbank.org/trade/comtrade/en/country/IND/year/2024/tradeflow/Imports/partner/ALL/product/800110",
+      "metric": "Reported gross imports of unalloyed unwrought tin",
+      "unit": "kg",
+      "scope": "India as reporter, 3 named trade partners",
+      "method": "Importer-reported trade by partner under HS 1988/92 code 800110. The 3 leading individually named partners by trade value are shown. Quantities are in kilograms of the traded commodity.",
+      "limitations": "Trade across all end uses. Customs data do not identify specific buyers, manufacturing inputs or physical shipping routes. Partner reports can differ.",
+      "kind": "Official observed data"
+    }
+  ],
+  "series": [
+    {
+      "id": "beans",
+      "material": "beans",
+      "stage": "Cultivation",
+      "source": "ind-coffee",
+      "unit": "thousand 60 kg bags",
+      "years": [
+        2023,
+        2024
+      ],
+      "estimated": [
+        true,
+        true
+      ],
+      "totals": [
+        169335,
+        176816
+      ],
+      "rows": {
+        "BR": [
+          66300,
+          65500
+        ],
+        "VN": [
+          27550,
+          29000
+        ],
+        "CO": [
+          12760,
+          14800
+        ],
+        "ET": [
+          9130,
+          11460
+        ],
+        "ID": [
+          8150,
+          10700
+        ],
+        "UG": [
+          6400,
+          6700
+        ],
+        "IN": [
+          6560,
+          6059
+        ],
+        "HN": [
+          5050,
+          5200
+        ],
+        "PE": [
+          3912,
+          4120
+        ],
+        "MX": [
+          3856,
+          3928
+        ],
+        "GT": [
+          3469,
+          3270
+        ],
+        "NI": [
+          2347,
+          2660
+        ],
+        "CN": [
+          1800,
+          1900
+        ],
+        "TZ": [
+          1350,
+          1350
+        ],
+        "MY": [
+          1330,
+          1400
+        ],
+        "CI": [
+          1325,
+          650
+        ],
+        "CR": [
+          1158,
+          1315
+        ],
+        "KE": [
+          825,
+          950
+        ],
+        "TH": [
+          750,
+          900
+        ],
+        "PG": [
+          980,
+          790
+        ],
+        "SV": [
+          604,
+          581
+        ],
+        "LA": [
+          410,
+          450
+        ],
+        "VE": [
+          500,
+          500
+        ],
+        "PH": [
+          450,
+          450
+        ],
+        "EC": [
+          370,
+          355
+        ]
+      },
+      "note": "USDA coffee production. Years 2023 and 2024 refer to marketing years 2023/24 and 2024/25. Harvest calendars vary by country."
+    },
+    {
+      "id": "cobalt-refining",
+      "material": "cobalt",
+      "stage": "Processing",
+      "source": "ind-cobalt",
+      "unit": "%",
+      "years": [
+        2023,
+        2024
+      ],
+      "estimated": [
+        true,
+        true
+      ],
+      "totals": [
+        100,
+        100
+      ],
+      "rows": {
+        "CN": [
+          78.6,
+          78.6
+        ],
+        "FI": [
+          8.3,
+          7.2
+        ],
+        "CA": [
+          2.9,
+          2.7
+        ],
+        "JP": [
+          1.8,
+          1.9
+        ],
+        "MG": [
+          1.6,
+          1.8
+        ],
+        "ID": [
+          0.8,
+          1.7
+        ],
+        "NO": [
+          1.6,
+          1.4
+        ],
+        "AU": [
+          1.6,
+          1.4
+        ]
+      },
+      "note": "Refined cobalt production across all applications. Unlisted countries and rounding account for the residual."
+    },
+    {
+      "id": "lithium-refining",
+      "material": "lithium",
+      "stage": "Processing",
+      "source": "ind-lithium",
+      "unit": "%",
+      "years": [
+        2024
+      ],
+      "estimated": [
+        true
+      ],
+      "totals": [
+        100
+      ],
+      "rows": {
+        "CN": [
+          70
+        ],
+        "CL": [
+          20
+        ]
+      },
+      "note": "Approximate shares of refined lithium output for the two largest producers. Remaining shares are unresolved."
+    },
+    {
+      "id": "nickel-refining",
+      "material": "nickel",
+      "stage": "Processing",
+      "source": "ind-minerals",
+      "unit": "%",
+      "years": [
+        2024
+      ],
+      "estimated": [
+        true
+      ],
+      "totals": [
+        100
+      ],
+      "rows": {
+        "ID": [
+          43
+        ],
+        "CN": [
+          30
+        ]
+      },
+      "note": "Refined nickel by production location, including forms used in steelmaking. China’s share is approximate. Only the two leading shares are included."
+    },
+    {
+      "id": "rare-refining",
+      "material": "rare",
+      "stage": "Processing",
+      "source": "ind-minerals",
+      "unit": "%",
+      "years": [
+        2024
+      ],
+      "estimated": [
+        true
+      ],
+      "totals": [
+        100
+      ],
+      "rows": {
+        "CN": [
+          91
+        ]
+      },
+      "note": "Magnet rare earths only. The IEA’s mineral-specific assessment on p. 175 gives China’s share across these refined elements."
+    },
+    {
+      "id": "polysilicon",
+      "material": "polysilicon",
+      "stage": "Processing",
+      "source": "ind-poly",
+      "unit": "%",
+      "years": [
+        2024
+      ],
+      "estimated": [
+        true
+      ],
+      "totals": [
+        100
+      ],
+      "rows": {
+        "CN": [
+          93.2
+        ],
+        "DE": [
+          3.1
+        ],
+        "US": [
+          1.6
+        ],
+        "MY": [
+          1.4
+        ]
+      },
+      "note": "Includes both solar and semiconductor applications. Published shares differ slightly from 100% due to rounding."
+    },
+    {
+      "id": "cells",
+      "material": "cells",
+      "stage": "Manufacturing",
+      "source": "ind-cells",
+      "unit": "%",
+      "years": [
+        2024
+      ],
+      "estimated": [
+        true
+      ],
+      "totals": [
+        100
+      ],
+      "rows": {
+        "CN": [
+          80
+        ]
+      },
+      "note": "Battery cell output. Only China’s share is quantified here. The other producers jointly account for the residual."
+    },
+    {
+      "id": "chips",
+      "material": "chips",
+      "stage": "Manufacturing",
+      "source": "ind-chips",
+      "unit": "%",
+      "years": [
+        2022
+      ],
+      "estimated": [
+        true
+      ],
+      "totals": [
+        100
+      ],
+      "rows": {
+        "CN": [
+          24
+        ],
+        "TW": [
+          18
+        ],
+        "KR": [
+          17
+        ],
+        "JP": [
+          17
+        ],
+        "US": [
+          10
+        ]
+      },
+      "note": "Wafer fabrication site capacity across technology nodes in 2022. Capacity shares cannot establish chip output or availability."
+    }
+  ],
+  "trade": [
+    {
+      "id": "trade-090111-br-us",
+      "material": "beans",
+      "from": "BR",
+      "to": "US",
+      "source": "ind-wits-us-090111",
+      "value": 438840000,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Green coffee, excluding decaffeinated beans · HS 090111. Commodity mass across all uses, reported by United States."
+    },
+    {
+      "id": "trade-090111-co-us",
+      "material": "beans",
+      "from": "CO",
+      "to": "US",
+      "source": "ind-wits-us-090111",
+      "value": 251617000,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Green coffee, excluding decaffeinated beans · HS 090111. Commodity mass across all uses, reported by United States."
+    },
+    {
+      "id": "trade-090111-gt-us",
+      "material": "beans",
+      "from": "GT",
+      "to": "US",
+      "source": "ind-wits-us-090111",
+      "value": 77880500,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Green coffee, excluding decaffeinated beans · HS 090111. Commodity mass across all uses, reported by United States."
+    },
+    {
+      "id": "trade-090111-br-de",
+      "material": "beans",
+      "from": "BR",
+      "to": "DE",
+      "source": "ind-wits-de-090111",
+      "value": 502695000,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Green coffee, excluding decaffeinated beans · HS 090111. Commodity mass across all uses, reported by Germany."
+    },
+    {
+      "id": "trade-090111-vn-de",
+      "material": "beans",
+      "from": "VN",
+      "to": "DE",
+      "source": "ind-wits-de-090111",
+      "value": 185002000,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Green coffee, excluding decaffeinated beans · HS 090111. Commodity mass across all uses, reported by Germany."
+    },
+    {
+      "id": "trade-090111-co-de",
+      "material": "beans",
+      "from": "CO",
+      "to": "DE",
+      "source": "ind-wits-de-090111",
+      "value": 51098000,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Green coffee, excluding decaffeinated beans · HS 090111. Commodity mass across all uses, reported by Germany."
+    },
+    {
+      "id": "trade-283691-cl-cn",
+      "material": "lithium",
+      "from": "CL",
+      "to": "CN",
+      "source": "ind-wits-cn-283691",
+      "value": 183634000,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Lithium carbonates · HS 283691. Commodity mass across all uses, reported by China."
+    },
+    {
+      "id": "trade-283691-ar-cn",
+      "material": "lithium",
+      "from": "AR",
+      "to": "CN",
+      "source": "ind-wits-cn-283691",
+      "value": 46508800,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Lithium carbonates · HS 283691. Commodity mass across all uses, reported by China."
+    },
+    {
+      "id": "trade-283691-kr-cn",
+      "material": "lithium",
+      "from": "KR",
+      "to": "CN",
+      "source": "ind-wits-cn-283691",
+      "value": 2622230,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Lithium carbonates · HS 283691. Commodity mass across all uses, reported by China."
+    },
+    {
+      "id": "trade-282520-cn-kr",
+      "material": "lithium",
+      "from": "CN",
+      "to": "KR",
+      "source": "ind-wits-kr-282520",
+      "value": 83863400,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Lithium oxide and hydroxide · HS 282520. Commodity mass across all uses, reported by South Korea."
+    },
+    {
+      "id": "trade-282520-cl-kr",
+      "material": "lithium",
+      "from": "CL",
+      "to": "KR",
+      "source": "ind-wits-kr-282520",
+      "value": 13400100,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Lithium oxide and hydroxide · HS 282520. Commodity mass across all uses, reported by South Korea."
+    },
+    {
+      "id": "trade-282520-us-kr",
+      "material": "lithium",
+      "from": "US",
+      "to": "KR",
+      "source": "ind-wits-kr-282520",
+      "value": 2121690,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Lithium oxide and hydroxide · HS 282520. Commodity mass across all uses, reported by South Korea."
+    },
+    {
+      "id": "trade-282520-au-kr",
+      "material": "lithium",
+      "from": "AU",
+      "to": "KR",
+      "source": "ind-wits-kr-282520",
+      "value": 2061480,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Lithium oxide and hydroxide · HS 282520. Commodity mass across all uses, reported by South Korea."
+    },
+    {
+      "id": "trade-810510-cd-cn",
+      "material": "cobalt",
+      "from": "CD",
+      "to": "CN",
+      "source": "ind-wits-cn-810510",
+      "value": 628191000,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Unwrought cobalt, mattes and other intermediates · HS 810510. Commodity mass across all uses, reported by China."
+    },
+    {
+      "id": "trade-810510-ca-cn",
+      "material": "cobalt",
+      "from": "CA",
+      "to": "CN",
+      "source": "ind-wits-cn-810510",
+      "value": 1274030,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Unwrought cobalt, mattes and other intermediates · HS 810510. Commodity mass across all uses, reported by China."
+    },
+    {
+      "id": "trade-810510-id-cn",
+      "material": "cobalt",
+      "from": "ID",
+      "to": "CN",
+      "source": "ind-wits-cn-810510",
+      "value": 2994930,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Unwrought cobalt, mattes and other intermediates · HS 810510. Commodity mass across all uses, reported by China."
+    },
+    {
+      "id": "trade-260300-cl-cn",
+      "material": "copper",
+      "from": "CL",
+      "to": "CN",
+      "source": "ind-wits-cn-260300",
+      "value": 9210400000,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Copper ores and concentrates · HS 260300. Commodity mass across all uses, reported by China."
+    },
+    {
+      "id": "trade-260300-pe-cn",
+      "material": "copper",
+      "from": "PE",
+      "to": "CN",
+      "source": "ind-wits-cn-260300",
+      "value": 6984350000,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Copper ores and concentrates · HS 260300. Commodity mass across all uses, reported by China."
+    },
+    {
+      "id": "trade-260300-mx-cn",
+      "material": "copper",
+      "from": "MX",
+      "to": "CN",
+      "source": "ind-wits-cn-260300",
+      "value": 1470790000,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Copper ores and concentrates · HS 260300. Commodity mass across all uses, reported by China."
+    },
+    {
+      "id": "trade-260400-nc-jp",
+      "material": "nickel",
+      "from": "NC",
+      "to": "JP",
+      "source": "ind-wits-jp-260400",
+      "value": 282010000,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Nickel ores and concentrates · HS 260400. Commodity mass across all uses, reported by Japan."
+    },
+    {
+      "id": "trade-260400-ph-jp",
+      "material": "nickel",
+      "from": "PH",
+      "to": "JP",
+      "source": "ind-wits-jp-260400",
+      "value": 307190000,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Nickel ores and concentrates · HS 260400. Commodity mass across all uses, reported by Japan."
+    },
+    {
+      "id": "trade-260400-za-jp",
+      "material": "nickel",
+      "from": "ZA",
+      "to": "JP",
+      "source": "ind-wits-jp-260400",
+      "value": 62189,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Nickel ores and concentrates · HS 260400. Commodity mass across all uses, reported by Japan."
+    },
+    {
+      "id": "trade-280461-de-cn",
+      "material": "silicon",
+      "from": "DE",
+      "to": "CN",
+      "source": "ind-wits-cn-280461",
+      "value": 28936300,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Silicon of at least 99.99% purity by weight · HS 280461. Commodity mass across all uses, reported by China."
+    },
+    {
+      "id": "trade-280461-my-cn",
+      "material": "silicon",
+      "from": "MY",
+      "to": "CN",
+      "source": "ind-wits-cn-280461",
+      "value": 8018880,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Silicon of at least 99.99% purity by weight · HS 280461. Commodity mass across all uses, reported by China."
+    },
+    {
+      "id": "trade-280461-jp-cn",
+      "material": "silicon",
+      "from": "JP",
+      "to": "CN",
+      "source": "ind-wits-cn-280461",
+      "value": 1358160,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Silicon of at least 99.99% purity by weight · HS 280461. Commodity mass across all uses, reported by China."
+    },
+    {
+      "id": "trade-854211-my-us",
+      "material": "chips",
+      "from": "MY",
+      "to": "US",
+      "source": "ind-wits-us-854211",
+      "value": 9533199040,
+      "unit": "USD",
+      "period": "2024",
+      "note": "Digital monolithic integrated circuits · HS 854211. Import value across all uses, reported by United States."
+    },
+    {
+      "id": "trade-854211-il-us",
+      "material": "chips",
+      "from": "IL",
+      "to": "US",
+      "source": "ind-wits-us-854211",
+      "value": 4178578250,
+      "unit": "USD",
+      "period": "2024",
+      "note": "Digital monolithic integrated circuits · HS 854211. Import value across all uses, reported by United States."
+    },
+    {
+      "id": "trade-854211-kr-us",
+      "material": "chips",
+      "from": "KR",
+      "to": "US",
+      "source": "ind-wits-us-854211",
+      "value": 2418702850,
+      "unit": "USD",
+      "period": "2024",
+      "note": "Digital monolithic integrated circuits · HS 854211. Import value across all uses, reported by United States."
+    },
+    {
+      "id": "trade-250410-cn-us",
+      "material": "graphite",
+      "from": "CN",
+      "to": "US",
+      "source": "ind-wits-us-250410",
+      "value": 25783200,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Natural graphite powder and flakes · HS 250410. Commodity mass across all uses, reported by United States."
+    },
+    {
+      "id": "trade-250410-ca-us",
+      "material": "graphite",
+      "from": "CA",
+      "to": "US",
+      "source": "ind-wits-us-250410",
+      "value": 10462000,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Natural graphite powder and flakes · HS 250410. Commodity mass across all uses, reported by United States."
+    },
+    {
+      "id": "trade-250410-mg-us",
+      "material": "graphite",
+      "from": "MG",
+      "to": "US",
+      "source": "ind-wits-us-250410",
+      "value": 8398220,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Natural graphite powder and flakes · HS 250410. Commodity mass across all uses, reported by United States."
+    },
+    {
+      "id": "trade-800110-id-in",
+      "material": "tin",
+      "from": "ID",
+      "to": "IN",
+      "source": "ind-wits-in-800110",
+      "value": 10219000,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Unalloyed unwrought tin · HS 800110. Commodity mass across all uses, reported by India."
+    },
+    {
+      "id": "trade-800110-my-in",
+      "material": "tin",
+      "from": "MY",
+      "to": "IN",
+      "source": "ind-wits-in-800110",
+      "value": 2275380,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Unalloyed unwrought tin · HS 800110. Commodity mass across all uses, reported by India."
+    },
+    {
+      "id": "trade-800110-cn-in",
+      "material": "tin",
+      "from": "CN",
+      "to": "IN",
+      "source": "ind-wits-in-800110",
+      "value": 250623,
+      "unit": "kg",
+      "period": "2024",
+      "note": "Unalloyed unwrought tin · HS 800110. Commodity mass across all uses, reported by India."
+    }
+  ]
+}

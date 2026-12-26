@@ -1,0 +1,47 @@
+{
+  "folders": [
+    "Research",
+    "Battery research"
+  ],
+  "entries": [
+    {
+      "id": "opentrace-cobalt-example",
+      "title": "Cobalt exposure · EV supply",
+      "folder": "Battery research",
+      "note": "Compare the 90-day baseline with a 30-day buffer. Check the USGS mine production estimates before interpreting the result.",
+      "date": "2026-12-19T11:20:00.000Z",
+      "view": {
+        "page": "simulator",
+        "p": "ev",
+        "sid": "lithium",
+        "cc": "CN",
+        "compare": [
+          "ev",
+          "battery"
+        ],
+        "scenario": {
+          "product": "ev",
+          "target": "cobalt",
+          "cc": "CD",
+          "type": "Output reduction",
+          "severity": 50,
+          "days": 90,
+          "buffer": 0
+        },
+        "ran": true,
+        "map": {
+          "material": "",
+          "stage": "",
+          "cc": "",
+          "band": "",
+          "coverage": "",
+          "layer": "Network",
+          "zoom": 1,
+          "dx": 0,
+          "dy": 0
+        },
+        "filters": {}
+      }
+    }
+  ]
+}

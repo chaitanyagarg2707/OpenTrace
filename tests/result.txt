@@ -1,0 +1,59 @@
+
+> opentrace@1.1.0 test
+> node --import tsx --test tests/*.test.ts
+
+Request failed Error
+✔ all references, units, years, country codes, values and unique keys (15.510051ms)
+✔ USGS quantity transcriptions and rounded denominator (0.280299ms)
+✔ time scope distinguishes 2022 fab capacity and coffee marketing years (0.311937ms)
+✔ HHI with one, two, four equal producers (0.311306ms)
+✔ coverage bounds, suppression and invalid denominator (0.424185ms)
+✔ all shares and residuals sum to 100 and HHI is bounded (0.633518ms)
+✔ known dependency paths, centrality and isolated sectors (2.400372ms)
+✔ cobalt 50% for 90 days and no unsupported propagation (0.713007ms)
+✔ shutdown, inventory, no shock and invalid ranges (0.713518ms)
+✔ all bilateral scenarios use own commodity bases and units (8.392209ms)
+✔ all production inputs simulate across connected chains (69.178085ms)
+✔ all map filters preserve geographic and data scope (13.786412ms)
+✔ source filtering by product, input and country (1.730009ms)
+✔ only compatible lifecycle shares are aggregated (0.249062ms)
+✔ reports have references and correct scopes across nine views (115.083304ms)
+✔ notebook validation, insert, read, edit, failed write, deletion (19.236277ms)
+✔ HTTP handler enforces loopback and validates API requests (23.495862ms)
+✔ all 19 series round trip through the TSV importer (7.011322ms)
+✔ normalization maps reported country names and scales without imputing (0.292218ms)
+✔ invalid countries, duplicate keys, incompatible units and missing totals rejected (0.578535ms)
+✔ environmental report scope and period-specific selections match (166.144797ms)
+✔ bundled investigation restores the example scenario to a fresh database (23.643182ms)
+✔ backup file reader merges folders, skips existing IDs, and rejects broken, wrong or oversized files (4.512634ms)
+✔ first schema is an exact round trip, including newlines, accented text and emoji (13.296307ms)
+✔ unversioned notes are optional and empty folders migrate without changing a workspace (2.784898ms)
+✔ unknown or future schema declarations never fall back to legacy (0.914739ms)
+✔ duplicate IDs and folder names reject the whole incoming file, distinct IDs preserve identical records (3.346949ms)
+✔ existing copies win, repeated merges are idempotent and counted (1.421577ms)
+✔ incomplete reads, corrupt UTF-8 and mixed valid/invalid rows leave current notes untouched (1.047067ms)
+✔ entry shape, real UTC dates, map and filter enums enforced before write (1.11564ms)
+✔ 500-record and UTF-8 byte limits apply both to exports and to combined workspaces (199.004912ms)
+✔ SQLite rolls back a mid-insert failure including folder deletes and revision (13.927713ms)
+✔ two editors cannot write the same SQLite revision (9.58236ms)
+HTTP scenario combinations: 558
+✔ all HTTP scenario results match the shared calculation and stale writes return 409 (742.431641ms)
+✔ coverage threshold, residual ambiguity and suppression are consistent everywhere (1.010913ms)
+✔ all graph endpoints reach a profile and stage subsets preserve direction (1.554226ms)
+✔ validator rejects duplicate connections, cycles, orphans, unbound sources and duplicate indicator keys (5.015626ms)
+✔ source units, trade direction, false dates, negative measurements and invalid geographies are rejected (10.13028ms)
+✔ trade units are commodity mass or value at the reported form, with corrected Vietnamese quantity (0.254852ms)
+✔ normalizer enforces real year labels, 3% rounding cutoff, percentages and 60 kg bags (0.851124ms)
+✔ simulation limits, no unresolved producer, and no false production in a trade shock (0.521941ms)
+✔ lifecycle, capacity, direct and derived measurements keep their own bases (0.161742ms)
+✔ report generation respects dates, active scenarios, matrix scope, title choice and safe CSV values (57.609843ms)
+✔ large changes are flagged for review while nulls stay missing (3.427369ms)
+✔ completed investigation reopens the paired 90-day scenarios with different buffers (1.101719ms)
+ℹ tests 45
+ℹ suites 0
+ℹ pass 45
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1605.900323

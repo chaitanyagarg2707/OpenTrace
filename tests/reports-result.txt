@@ -1,0 +1,25 @@
+
+> opentrace@1.1.0 test:reports
+> node tests/reports.mjs ../release-evidence
+
+Dashboard navigation to heading 689 ms
+PASS dashboard CSV JSON PDF downloads 998 ms combined
+PASS products CSV JSON PDF downloads 937 ms combined
+PASS map CSV JSON PDF downloads 708 ms combined
+PASS country CSV JSON PDF downloads 606 ms combined
+PASS resources CSV JSON PDF downloads 858 ms combined
+PASS risk CSV JSON PDF downloads 844 ms combined
+PASS environment CSV JSON PDF downloads 700 ms combined
+PASS compare CSV JSON PDF downloads 683 ms combined
+PASS EV-cobalt CSV JSON PDF downloads 996 ms combined
+PASS 18 keyboard dialog checks, map controls at six widths, full and filtered evidence, individual export and processing shutdown
+dashboard 585 rows, 31 pages, 45 links
+products 327 rows, 17 pages, 20 links
+map 117 rows, 9 pages, 16 links
+country 99 rows, 6 pages, 12 links
+resources 75 rows, 5 pages, 10 links
+risk 549 rows, 29 pages, 45 links
+environment 287 rows, 15 pages, 19 links
+compare 489 rows, 25 pages, 33 links
+EV-cobalt 336 rows, 17 pages, 20 links
+PASS 9 report sets, 2864 matching CSV/JSON rows, 154 PDF pages, 220 reference links

@@ -1,0 +1,3 @@
+PASS legacy SQLite migration, unchanged notebook and same served HTML except mode
+PASS portable 390px touch emulation, paired picker import, reload, reruns, country selection and re-export
+PASS SQLite 390px touch emulation, paired picker import, reload, reruns, country selection and re-export
