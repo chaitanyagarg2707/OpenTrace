@@ -4,6 +4,16 @@
 
 Explore how a smartphone, electric vehicle, lithium-ion battery, solar panel, semiconductor or bag of coffee depends on materials and manufacturing stages around the world. This edition covers 65 named economies, 12 resources, two downstream industry inputs, 19 quantitative series, 34 import links and 27 environmental indicators. The evidence register has 45 entries.
 
+### Live application
+
+**[Launch OpenTrace](https://opentrace-web.pages.dev/)**
+
+Explore the live application and its supply-chain intelligence, product exploration, risk analysis, environmental evidence and disruption simulation features.
+
+**Source code:** [GitHub repository](https://github.com/chaitanyagarg2707/OpenTrace)
+
+**Hosting:** Cloudflare Pages
+
 ![Dashboard](screenshots/OpenTrace-overview.jpg)
 
 ### Explore the interface
@@ -93,5 +103,5 @@ A rebuild regenerates both files in dist. For development, edit src or data, reb
 - [RELEASE_NOTES.md](RELEASE_NOTES.md) summarises the changes in this version.
 - [Screenshots](screenshots/) show major modules, phone and tablet layouts. [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) contains software notices.
 
-No website was published. No account, paid service or private user data is included.
+No account, paid service or private user data is included.
 
